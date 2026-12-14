@@ -5,4 +5,4 @@ It stores entries in a text file and provides a simple menu-driven interface for
 
 ## Output
 
-![Personal Journal Manager Output](Output.webp>)
+![Personal Journal Manager Output](Output.png)
