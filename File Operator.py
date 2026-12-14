@@ -28,7 +28,6 @@ class JournalManager:
         except OSError as e:
             print("Error while adding entry:", e)
 
-    # View All Entries
     def view_entries(self):
 
         try:
@@ -83,7 +82,6 @@ class JournalManager:
         except OSError as e:
             print("Error while searching:", e)
 
-    # Delete All Entries
     def delete_entries(self):
 
         confirm = input(
